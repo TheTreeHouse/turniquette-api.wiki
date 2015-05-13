@@ -19,6 +19,22 @@ My ideas:
 ***
 ### @d2bit:
 
+My idea is pretty similar to Marc's one, but with different naming
+
+* Users joins Teams
+
+  > A User belongs to one or many Teams.
+
+* Teams creates Events
+
+  > Teams has programated Events, which are periodically done.
+
+* Events are done by Users
+
+  > Those Team-Users can be known as Group of users and can be randomly created (each time all users has participated) & edited after that with some kind of agreement between users or group.
+
+[ER Scheme](https://www.draw.io/?#G0B6NwehbDDqLrZ2Vrb2x2WHl2SEk)
+
 ***
 ### @Dygerydoo:
 
