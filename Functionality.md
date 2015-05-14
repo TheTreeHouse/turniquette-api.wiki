@@ -71,4 +71,3 @@ My idea is pretty similar to Marc's one, but with different naming
 > * The system must notify the members of a group that is your turn
 
 [Clases diagram](https://drive.google.com/open?id=0B0Nr9C2oECY7Z0ZsbTZQS1FPdGM&authuser=0)
-***
