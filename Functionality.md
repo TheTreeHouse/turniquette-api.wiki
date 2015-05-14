@@ -46,9 +46,6 @@ My idea is pretty similar to Marc's one, but with different naming
 
   > Maybe include two groups of people, Team who has to done something which receives a notification, and people who receives a notification that they use to notify the first group if someone is not aware.
  
-* Because Im a nigga
-
-  > Send s.o.s to Mercadona at least 2 times per week because I need to eat flies.
 ***
 ### @gponsu:
 
