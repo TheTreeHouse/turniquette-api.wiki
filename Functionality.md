@@ -40,9 +40,12 @@ My idea is pretty similar to Marc's one, but with different naming
 
 * Random activities
 
-  > We can create a list of random activities created by random users to share with others
+  > We can create a list of random activities, created by random users to share with others like popular activities or something similar.
 
-* 
+* Notifications
+
+  > Maybe include two groups of people, Team who has to done something which receives a notification, and people who receives a notification that they use to notify the first group if someone is not aware.
+ 
 ***
 ### @gponsu:
 
