@@ -38,6 +38,11 @@ My idea is pretty similar to Marc's one, but with different naming
 ***
 ### @Dygerydoo:
 
+* Random activities
+
+  > We can create a list of random activities created by random users to share with others
+
+* 
 ***
 ### @gponsu:
 
