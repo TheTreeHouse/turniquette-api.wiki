@@ -49,4 +49,24 @@ My idea is pretty similar to Marc's one, but with different naming
 ***
 ### @gponsu:
 
+* User management
+> * A user should be able to register
+> * A user should be able to login
+
+* Teams management
+> * A user should be able to create Teams
+> * A user should be able to see all Teams
+> * A user should be able to delete your Teams
+> * A user should be able to invite others to their Teams
+> * A user should be able pertenercer several Teams
+
+* Groups management
+> * The owner of a team must be able to divide the team into groups of users
+> * The owner of a team must be able to remove groups
+> * The owner of a team must be able to switch users from one group to another
+
+* Events management
+> * The owner of a team can schedule periodical events
+> * The owner of a team must be able to sort the groups to assign their turn
+> * The system must notify the members of a group that is your turn
 ***
