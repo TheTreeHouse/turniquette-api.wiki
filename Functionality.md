@@ -33,7 +33,9 @@ My idea is pretty similar to Marc's one, but with different naming
 
   > Those Team-Users can be known as Group of users and can be randomly created (each time all users has participated) & edited after that with some kind of agreement between users or group.
 
-[ER Scheme](https://www.draw.io/?#G0B6NwehbDDqLrZ2Vrb2x2WHl2SEk)
+[UserStory DriveDocument](https://docs.google.com/document/d/1BADZhXNYI-fM8YxBSIAEA2FaqMkO2YLweoydm7bv8DM/edit?usp=sharing)
+
+[ER Scheme](https://drive.google.com/open?id=0B6NwehbDDqLrMkJBM2pLdVVuOFE&authuser=0)
 
 ***
 ### @Dygerydoo:
