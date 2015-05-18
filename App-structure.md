@@ -26,4 +26,3 @@ I think like you...
 * API Rest
 * Web app
 * Mobile app
-***
