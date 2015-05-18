@@ -18,5 +18,5 @@
 
 ***
 ## @gponsu would like to use:
-![Yeoman](https://blog.openshift.com/wp-content/uploads/imported/yeoman-logo.png =100x)
+<img src="https://blog.openshift.com/wp-content/uploads/imported/yeoman-logo.png">
 ![Ionic JS](http://nolanlawson.github.io/brooklyn-js-html5-mobile-apps/img/framework_ionic.jpg =100x)
