@@ -18,5 +18,5 @@
 
 ***
 ## @gponsu would like to use:
-![Yeoman](http://cdn.tutsplus.com/net/uploads/legacy/2122_yeoman/images/introduction-to-yeoman.jpg)
+![Yeoman](https://blog.openshift.com/wp-content/uploads/imported/yeoman-logo.png)
 ![Ionic JS](http://nolanlawson.github.io/brooklyn-js-html5-mobile-apps/img/framework_ionic.jpg)
