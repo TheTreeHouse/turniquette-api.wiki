@@ -9,6 +9,12 @@ I would like to create (in this order):
 
 ***
 ### @d2bit:
+I suggest...
+
+* API Rest
+* JS based SPA (Single Page Application)
+* Google Chrome extension
+* Mobile app
 
 ***
 ### @Dygerydoo:
