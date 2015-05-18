@@ -10,6 +10,9 @@
 ***
 ## @d2bit would like to use:
 
+* RubyOnRails + MongoDB + Redis(if needed)
+* Bootstrap + SCSS + EmberJS + Gulp(as task runner)
+
 ***
 ## @Dygerydoo would like to use:
 
